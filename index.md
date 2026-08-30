@@ -5,7 +5,7 @@ title: NoviDesk 隐私说明 · Privacy Policy
 
 # NoviDesk 隐私说明 <span class="en">NoviDesk Privacy Policy</span>
 
-> 最后更新 / Last updated: 2026-08-23
+> 最后更新 / Last updated: 2026-08-30
 > 应用 / App: NoviDesk（项目名 NoviDesk Station 小维桌面工作站）　版本 / Version: 1.6.07
 > 发布者 / Publisher: Littlesoft Team
 
@@ -35,9 +35,9 @@ title: NoviDesk 隐私说明 · Privacy Policy
 
 ## 5. 授权与激活 <span class="en">License and Activation</span>
 
-<p class="zh">NoviDesk 的基础功能免费，部分高级功能（Pro）通过离线激活码开启。激活验证在你的设备本地通过数字签名完成，不连接任何远程服务器，也不会上传硬件信息或机器指纹。激活状态仅保存在本机。应用内"升级 Pro"按钮在你主动点击时，才会打开外部购买网页（由你自行决定是否访问），该过程不会自动上传任何数据。</p>
+<p class="zh">NoviDesk 的基础功能免费，部分高级功能（Pro）通过离线激活码开启。激活验证在你的设备本地通过数字签名完成，不连接任何远程服务器，也不会上传硬件信息或机器指纹。激活状态仅保存在本机。应用内"升级 Pro"按钮在你主动点击时，才会打开外部购买网页（由你自行决定是否访问），该过程不会自动上传任何数据；任何付款均由该外部服务商处理，我们不会接收或保存你的支付信息。</p>
 
-<p class="en">NoviDesk's basic features are free; some advanced (Pro) features are unlocked with an offline activation code. Activation is verified locally on your device through a digital signature—no remote server is contacted and no hardware information or machine fingerprint is uploaded. Activation state is stored only on your device. The in-app "Upgrade to Pro" button opens an external purchase webpage only when you click it voluntarily; no data is uploaded automatically in this process.</p>
+<p class="en">NoviDesk's basic features are free; some advanced (Pro) features are unlocked with an offline activation code. Activation is verified locally on your device through a digital signature—no remote server is contacted and no hardware information or machine fingerprint is uploaded. Activation state is stored only on your device. The in-app "Upgrade to Pro" button opens an external purchase webpage only when you click it voluntarily; no data is uploaded automatically in this process. Any payment is handled by that external provider; we do not receive or store your payment details.</p>
 
 ## 6. 数据存储与安全 <span class="en">Data Storage and Security</span>
 
