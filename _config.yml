@@ -1,0 +1,21 @@
+# NoviDesk 隐私说明 — GitHub Pages (Jekyll) 配置
+# 直接 push 到 main 分支，由 GitHub Pages 自动用此配置构建并发布。
+# 不使用任何第三方主题与 CDN，全部用仓库内自定义布局/样式，国内可直连。
+
+title: NoviDesk 隐私说明
+description: >-
+  NoviDesk 隐私说明（Privacy Policy）——本地桌面效率工具如何（以及不如何）处理你的数据。
+  NoviDesk Privacy Policy — how this local desktop productivity tool handles (and does not handle) your data.
+lang: zh-CN
+
+# 项目站点（project site）根路径：GitHub 自动分配为 https://<user>.github.io/<repo>/
+# 必须加这一行，否则 /assets/css/style.css 会指向域名根而 404，页面白屏
+baseurl: /NoviDesk-Privacy
+
+# 不使用第三方主题，使用仓库内 _layouts/default.html + assets/css/style.css
+theme: null
+
+# 发布时排除仓库说明文件（不进入站点）
+exclude:
+  - README.md
+  - LICENSE
